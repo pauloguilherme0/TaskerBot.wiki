@@ -1,5 +1,3 @@
-# Uma Boa Maneira de Organizar Suas Branches, Commits e Pull Requests
-
 ## Passo 1 - Nome da Branch
 
 ### Padrão:
@@ -111,4 +109,10 @@ Em uma pull request procure preencher outros dois campos (exemplos usando o GitH
 - **Assignees**: As pessoas que trabalharam naquele recurso, porque em caso de problemas, é fácil achar quem tem mais contexto no time.
 - **Labels**: Uma ou mais labels que fazem sentido para aquele recurso (eu gosto de bastante informação, pra mim quanto mais melhor)
 
-Por último, crie múltiplos commits para suas alterações. Procure não alterar uma feature inteira e jogar um número enorme de arquivos (salvo exceções) em um único commit. Assim fica mais fácil também de entender o que rolou no processo de desenvolvimento daquele recurso.
+Por último, crie múltiplos commits para suas alterações. Procure não alterar uma feature inteira e jogar um número enorme de arquivos (salvo exceções) em um único commit. Assim fica mais fácil também de entender o que rolou no processo de desenvolvimento daquele recurso.     
+ 
+## Referências
+
+**Autor**: Gustavo Sales
+
+**Fonte**: https://www.tabnews.com.br/guscsales/uma-maneira-de-organizar-suas-branches-commits-e-pull-requests
