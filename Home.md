@@ -8,3 +8,4 @@ Nesta Wiki, você encontrará informações detalhadas sobre como configurar e u
 - [Variáveis de Ambiente](https://github.com/pauloguilherme0/TaskerBot/wiki/Vari%C3%A1veis-de-Ambiente)
 - [Hospedagem na DisCloud](https://github.com/pauloguilherme0/TaskerBot/wiki/Hospedagem-na-DisCloud)
 - [Como Adicionar o Bot a um Servidor](https://github.com/pauloguilherme0/TaskerBot/wiki/Como-Adicionar-o-Bot-a-um-Servidor)
+- [Como Organizar Branches e PR's](https://github.com/pauloguilherme0/TaskerBot/wiki/Como-organizar-suas-Branches,-Commits-e-Pull-Requests)
